@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stellar Music Player</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <div class="main-container">
+        <section class="player">
+            <div class="album-art-container">
+                <div class="circular-progress"></div>
+                <div class="album-art"></div>
+            </div>
+
+            <div class="song-info">
+                <h1>Oru Manam</h1>
+                <p>Harris Jayaraj</p>
+            </div>
+            <div class="progress-container">
+            <div style="display: flex; justify-content: space-between; font-size: 11px; color: var(--text-dim);"> <span>1:24</span> <span>4:02</span> </div>
+            <div style="height: 4px; background: #334155; border-radius: 2px;">
+                <div style="width: 35%; height: 100%; background: #9c11b8; border-radius: 2px;"></div>
+            </div>
+           </div>
+
+            <div class="visualizer">
+                <div class="wave"></div>
+            </div>
+
+            <div class="controls">
+                <i class="fas fa-random"></i>
+                <i class="fas fa-step-backward"></i>
+                <div class="play-btn">
+                    <i class="fas fa-play"></i>
+                </div>
+                <i class="fas fa-step-forward"></i>
+                <i class="fas fa-redo"></i>
+            </div>
+        </section>
+
+        <section class="playlist">
+           <div class="list-head">
+             <h3>Up Next</h3>
+               <i>5 songs</i>
+            </div>
+            
+            <div class="track-list">
+                <div class="track-item">
+                    <i class="fas fa-play"></i>
+                    <div class="track-details">
+                        <span class="title">Iragai poley</span>
+                        <span class="artist">Yuvan shankar raja</span>
+                    </div>
+                    <span class="duration">5:15</span>
+                </div>
+
+                <div class="track-item active">
+                    <i class="fas fa-pause"></i>
+                    <div class="track-details">
+                        <span class="title">Oru Manam</span>
+                        <span class="artist">Harris Jayaraj</span>
+                    </div>
+                    <span class="duration">4:02</span>
+                </div>
+
+                <div class="track-item">
+                    <i class="fas fa-play"></i>
+                    <div class="track-details">
+                        <span class="title">Oxygen</span>
+                        <span class="artist">Hiphop Tamizha</span>
+                    </div>
+                    <span class="duration">5:26</span>
+                </div>
+                 <div class="track-item">
+                    <i class="fas fa-play"></i>
+                    <div class="track-details">
+                        <span class="title">Idhazhin Oram</span>
+                        <span class="artist">Aniruth</span>
+                    </div>
+                    <span class="duration">4:55</span>
+                </div>
+                 <div class="track-item">
+                    <i class="fas fa-play"></i>
+                    <div class="track-details">
+                        <span class="title">Yaarumilla</span>
+                        <span class="artist">A.R.Rahman</span>
+                    </div>
+                    <span class="duration">5:10</span>
+                </div>
+                
+            </div>
+        </section>
+    </div>
+
+</body>
+</html>
